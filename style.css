@@ -1,0 +1,48 @@
+:root {
+    --bg: #f8f9fa;
+    --node-fill: #b2f2bb; /* Pastel Green */
+    --node-stroke: #51cf66;
+    --traverse-fill: #a5d8ff; /* Pastel Blue */
+    --delete-btn: #ffc9c9;
+    --delete-text: #c92a2a;
+}
+
+body { background: var(--bg); font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+.main-wrapper { max-width: 1000px; margin: auto; }
+header { background: #fff; padding: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center; }
+
+.btn { padding: 10px 15px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin: 5px; transition: transform 0.1s; }
+.btn:active { transform: scale(0.95); }
+.btn-primary { background: #d3f9d8; color: #2b8a3e; }
+.btn-search { background: #fff3bf; color: #f08c00; }
+.btn-delete { background: var(--delete-btn); color: var(--delete-text); }
+.btn-alt { background: #e3fafc; color: #0b7285; }
+.btn-clear { background: #f1f3f5; color: #495057; }
+
+.rotation-box { margin: 15px 0; padding: 15px; background: #fff9db; border-left: 5px solid #fab005; border-radius: 8px; font-weight: bold; }
+.traversal-output { background: #fff; padding: 15px; border-radius: 10px; border: 1px dashed #ccc; margin-bottom: 20px; }
+.canvas-box { background: #fff; height: 500px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); overflow: hidden; }
+
+/* NODES AND TEXT */
+.node circle { 
+    fill: var(--node-fill); 
+    stroke: var(--node-stroke); 
+    stroke-width: 2px; 
+    transition: fill 0.3s;
+}
+
+.node-text { 
+    fill: #000000 !important; 
+    font-weight: bold; 
+    font-size: 14px; 
+    pointer-events: none;
+}
+
+.bf-text { 
+    fill: #000000 !important; 
+    font-size: 11px; 
+    font-weight: 900; 
+}
+
+.link { stroke: #adb5bd; stroke-width: 2px; fill: none; }
+.node.active circle { fill: var(--traverse-fill); stroke: #1971c2; }

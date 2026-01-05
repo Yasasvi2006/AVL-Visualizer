@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AVL Lab | Tree & Rotations</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="main-wrapper">
+        <header>
+            <h1>AVL Tree Visualizer</h1>
+            <div class="control-panel">
+                <input type="number" id="node-input" placeholder="Value">
+                <button onclick="onInsert()" class="btn btn-primary">Insert</button>
+                <button onclick="onDelete()" class="btn btn-delete">Delete</button>
+                <button onclick="onSearch()" class="btn btn-search">Search</button>
+                <button onclick="onClear()" class="btn btn-clear">Clear</button>
+            </div>
+            <div class="traversal-controls">
+                <button onclick="handleTraverse('pre')" class="btn btn-alt">Pre-Order</button>
+                <button onclick="handleTraverse('in')" class="btn btn-alt">In-Order</button>
+                <button onclick="handleTraverse('post')" class="btn btn-alt">Post-Order</button>
+            </div>
+        </header>
+
+        <section class="display-area">
+            <div id="rotation-log" class="rotation-box">
+                <strong>Status:</strong> <span id="rotation-text">None</span>
+            </div>
+            <div class="traversal-output">
+                <strong>Sequence:</strong> <span id="sequence-txt">...</span>
+            </div>
+            <div class="canvas-box">
+                <div id="avl-canvas"></div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
